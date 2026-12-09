@@ -1,0 +1,2119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE tv SYSTEM "xmltv.dtd">
+<tv generator-info-name="axn_hd_epg" source-info-name="mncvision.id">
+  <channel id="axn">
+    <display-name>AXN HD</display-name>
+    <display-name>AXN</display-name>
+    <icon src="https://www.mncvision.id/userfiles/image/channel/channel_438.png"/>
+  </channel>
+  <programme start="20261209003000 +0800" stop="20261209012500 +0800" channel="axn">
+    <title lang="en">FBI: International S4, Ep 7</title>
+    <sub-title lang="en">S04E07</sub-title>
+    <episode-num system="xmltv_ns">3.6.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261209012500 +0800" stop="20261209022000 +0800" channel="axn">
+    <title lang="en">Coroner S4, Ep 1</title>
+    <sub-title lang="en">S04E01</sub-title>
+    <episode-num system="xmltv_ns">3.0.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261209022000 +0800" stop="20261209031500 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 3</title>
+    <sub-title lang="en">S02E03</sub-title>
+    <episode-num system="xmltv_ns">1.2.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261209031500 +0800" stop="20261209041000 +0800" channel="axn">
+    <title lang="en">NCIS: Origins S2, Ep 12</title>
+    <sub-title lang="en">S02E12</sub-title>
+    <episode-num system="xmltv_ns">1.11.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261209041000 +0800" stop="20261209050500 +0800" channel="axn">
+    <title lang="en">Elsbeth S3, Ep 16</title>
+    <sub-title lang="en">S03E16</sub-title>
+    <episode-num system="xmltv_ns">2.15.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261209050500 +0800" stop="20261209060000 +0800" channel="axn">
+    <title lang="en">Hudson &amp; Rex S7, Ep 1</title>
+    <sub-title lang="en">S07E01</sub-title>
+    <episode-num system="xmltv_ns">6.0.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261209060000 +0800" stop="20261209064500 +0800" channel="axn">
+    <title lang="en">Coroner S4, Ep 1</title>
+    <sub-title lang="en">S04E01</sub-title>
+    <episode-num system="xmltv_ns">3.0.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261209064500 +0800" stop="20261209073000 +0800" channel="axn">
+    <title lang="en">Elsbeth S3, Ep 16</title>
+    <sub-title lang="en">S03E16</sub-title>
+    <episode-num system="xmltv_ns">2.15.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261209073000 +0800" stop="20261209082000 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 3</title>
+    <sub-title lang="en">S02E03</sub-title>
+    <episode-num system="xmltv_ns">1.2.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261209082000 +0800" stop="20261209091000 +0800" channel="axn">
+    <title lang="en">NCIS: Origins S2, Ep 12</title>
+    <sub-title lang="en">S02E12</sub-title>
+    <episode-num system="xmltv_ns">1.11.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261209091000 +0800" stop="20261209100500 +0800" channel="axn">
+    <title lang="en">Hudson &amp; Rex S7, Ep 1</title>
+    <sub-title lang="en">S07E01</sub-title>
+    <episode-num system="xmltv_ns">6.0.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261209100500 +0800" stop="20261209110000 +0800" channel="axn">
+    <title lang="en">Coroner S4, Ep 1</title>
+    <sub-title lang="en">S04E01</sub-title>
+    <episode-num system="xmltv_ns">3.0.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261209110000 +0800" stop="20261209115500 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 3</title>
+    <sub-title lang="en">S02E03</sub-title>
+    <episode-num system="xmltv_ns">1.2.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261209115500 +0800" stop="20261209125000 +0800" channel="axn">
+    <title lang="en">FBI: International S4, Ep 7</title>
+    <sub-title lang="en">S04E07</sub-title>
+    <episode-num system="xmltv_ns">3.6.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261209125000 +0800" stop="20261209134000 +0800" channel="axn">
+    <title lang="en">NCIS: Origins S2, Ep 12</title>
+    <sub-title lang="en">S02E12</sub-title>
+    <episode-num system="xmltv_ns">1.11.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261209134000 +0800" stop="20261209143500 +0800" channel="axn">
+    <title lang="en">Elsbeth S3, Ep 16</title>
+    <sub-title lang="en">S03E16</sub-title>
+    <episode-num system="xmltv_ns">2.15.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261209143500 +0800" stop="20261209153000 +0800" channel="axn">
+    <title lang="en">Coroner S4, Ep 1</title>
+    <sub-title lang="en">S04E01</sub-title>
+    <episode-num system="xmltv_ns">3.0.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261209153000 +0800" stop="20261209162000 +0800" channel="axn">
+    <title lang="en">FBI: International S4, Ep 7</title>
+    <sub-title lang="en">S04E07</sub-title>
+    <episode-num system="xmltv_ns">3.6.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261209162000 +0800" stop="20261209171500 +0800" channel="axn">
+    <title lang="en">Hudson &amp; Rex S7, Ep 1</title>
+    <sub-title lang="en">S07E01</sub-title>
+    <episode-num system="xmltv_ns">6.0.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261209171500 +0800" stop="20261209180500 +0800" channel="axn">
+    <title lang="en">Elsbeth S3, Ep 17</title>
+    <sub-title lang="en">S03E17</sub-title>
+    <episode-num system="xmltv_ns">2.16.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261209180500 +0800" stop="20261209190000 +0800" channel="axn">
+    <title lang="en">Hudson &amp; Rex S7, Ep 2</title>
+    <sub-title lang="en">S07E02</sub-title>
+    <episode-num system="xmltv_ns">6.1.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261209190000 +0800" stop="20261209195500 +0800" channel="axn">
+    <title lang="en">Coroner S4, Ep 2</title>
+    <sub-title lang="en">S04E02</sub-title>
+    <episode-num system="xmltv_ns">3.1.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261209195500 +0800" stop="20261209205000 +0800" channel="axn">
+    <title lang="en">FBI: International S4, Ep 8</title>
+    <sub-title lang="en">S04E08</sub-title>
+    <episode-num system="xmltv_ns">3.7.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261209205000 +0800" stop="20261209214500 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 4</title>
+    <sub-title lang="en">S02E04</sub-title>
+    <episode-num system="xmltv_ns">1.3.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261209214500 +0800" stop="20261209224000 +0800" channel="axn">
+    <title lang="en">NCIS: Origins S2, Ep 13</title>
+    <sub-title lang="en">S02E13</sub-title>
+    <episode-num system="xmltv_ns">1.12.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261209224000 +0800" stop="20261209233500 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 4</title>
+    <sub-title lang="en">S02E04</sub-title>
+    <episode-num system="xmltv_ns">1.3.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261209233500 +0800" stop="20261210003000 +0800" channel="axn">
+    <title lang="en">NCIS: Origins S2, Ep 13</title>
+    <sub-title lang="en">S02E13</sub-title>
+    <episode-num system="xmltv_ns">1.12.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261210003000 +0800" stop="20261210012500 +0800" channel="axn">
+    <title lang="en">FBI: International S4, Ep 8</title>
+    <sub-title lang="en">S04E08</sub-title>
+    <episode-num system="xmltv_ns">3.7.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261210012500 +0800" stop="20261210022000 +0800" channel="axn">
+    <title lang="en">Coroner S4, Ep 2</title>
+    <sub-title lang="en">S04E02</sub-title>
+    <episode-num system="xmltv_ns">3.1.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261210022000 +0800" stop="20261210031500 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 4</title>
+    <sub-title lang="en">S02E04</sub-title>
+    <episode-num system="xmltv_ns">1.3.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261210031500 +0800" stop="20261210041000 +0800" channel="axn">
+    <title lang="en">NCIS: Origins S2, Ep 13</title>
+    <sub-title lang="en">S02E13</sub-title>
+    <episode-num system="xmltv_ns">1.12.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261210041000 +0800" stop="20261210050500 +0800" channel="axn">
+    <title lang="en">Elsbeth S3, Ep 17</title>
+    <sub-title lang="en">S03E17</sub-title>
+    <episode-num system="xmltv_ns">2.16.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261210050500 +0800" stop="20261210060000 +0800" channel="axn">
+    <title lang="en">Hudson &amp; Rex S7, Ep 2</title>
+    <sub-title lang="en">S07E02</sub-title>
+    <episode-num system="xmltv_ns">6.1.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261210060000 +0800" stop="20261210064500 +0800" channel="axn">
+    <title lang="en">Coroner S4, Ep 2</title>
+    <sub-title lang="en">S04E02</sub-title>
+    <episode-num system="xmltv_ns">3.1.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261210064500 +0800" stop="20261210073000 +0800" channel="axn">
+    <title lang="en">Elsbeth S3, Ep 17</title>
+    <sub-title lang="en">S03E17</sub-title>
+    <episode-num system="xmltv_ns">2.16.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261210073000 +0800" stop="20261210082000 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 4</title>
+    <sub-title lang="en">S02E04</sub-title>
+    <episode-num system="xmltv_ns">1.3.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261210082000 +0800" stop="20261210091000 +0800" channel="axn">
+    <title lang="en">NCIS: Origins S2, Ep 13</title>
+    <sub-title lang="en">S02E13</sub-title>
+    <episode-num system="xmltv_ns">1.12.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261210091000 +0800" stop="20261210100500 +0800" channel="axn">
+    <title lang="en">Hudson &amp; Rex S7, Ep 2</title>
+    <sub-title lang="en">S07E02</sub-title>
+    <episode-num system="xmltv_ns">6.1.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261210100500 +0800" stop="20261210110000 +0800" channel="axn">
+    <title lang="en">Coroner S4, Ep 2</title>
+    <sub-title lang="en">S04E02</sub-title>
+    <episode-num system="xmltv_ns">3.1.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261210110000 +0800" stop="20261210115500 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 4</title>
+    <sub-title lang="en">S02E04</sub-title>
+    <episode-num system="xmltv_ns">1.3.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261210115500 +0800" stop="20261210124500 +0800" channel="axn">
+    <title lang="en">FBI: International S4, Ep 8</title>
+    <sub-title lang="en">S04E08</sub-title>
+    <episode-num system="xmltv_ns">3.7.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261210124500 +0800" stop="20261210134000 +0800" channel="axn">
+    <title lang="en">NCIS: Origins S2, Ep 13</title>
+    <sub-title lang="en">S02E13</sub-title>
+    <episode-num system="xmltv_ns">1.12.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261210134000 +0800" stop="20261210143500 +0800" channel="axn">
+    <title lang="en">Elsbeth S3, Ep 17</title>
+    <sub-title lang="en">S03E17</sub-title>
+    <episode-num system="xmltv_ns">2.16.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261210143500 +0800" stop="20261210153000 +0800" channel="axn">
+    <title lang="en">Coroner S4, Ep 2</title>
+    <sub-title lang="en">S04E02</sub-title>
+    <episode-num system="xmltv_ns">3.1.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261210153000 +0800" stop="20261210162000 +0800" channel="axn">
+    <title lang="en">FBI: International S4, Ep 8</title>
+    <sub-title lang="en">S04E08</sub-title>
+    <episode-num system="xmltv_ns">3.7.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261210162000 +0800" stop="20261210171500 +0800" channel="axn">
+    <title lang="en">Hudson &amp; Rex S7, Ep 2</title>
+    <sub-title lang="en">S07E02</sub-title>
+    <episode-num system="xmltv_ns">6.1.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261210171500 +0800" stop="20261210180500 +0800" channel="axn">
+    <title lang="en">Elsbeth S3, Ep 18</title>
+    <sub-title lang="en">S03E18</sub-title>
+    <episode-num system="xmltv_ns">2.17.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261210180500 +0800" stop="20261210190000 +0800" channel="axn">
+    <title lang="en">Hudson &amp; Rex S7, Ep 3</title>
+    <sub-title lang="en">S07E03</sub-title>
+    <episode-num system="xmltv_ns">6.2.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261210190000 +0800" stop="20261210195500 +0800" channel="axn">
+    <title lang="en">Coroner S4, Ep 3</title>
+    <sub-title lang="en">S04E03</sub-title>
+    <episode-num system="xmltv_ns">3.2.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261210195500 +0800" stop="20261210205000 +0800" channel="axn">
+    <title lang="en">FBI: International S4, Ep 9</title>
+    <sub-title lang="en">S04E09</sub-title>
+    <episode-num system="xmltv_ns">3.8.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261210205000 +0800" stop="20261210214500 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 5</title>
+    <sub-title lang="en">S02E05</sub-title>
+    <episode-num system="xmltv_ns">1.4.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261210214500 +0800" stop="20261210224000 +0800" channel="axn">
+    <title lang="en">NCIS: Origins S2, Ep 14</title>
+    <sub-title lang="en">S02E14</sub-title>
+    <episode-num system="xmltv_ns">1.13.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261210224000 +0800" stop="20261210233500 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 5</title>
+    <sub-title lang="en">S02E05</sub-title>
+    <episode-num system="xmltv_ns">1.4.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261210233500 +0800" stop="20261211003000 +0800" channel="axn">
+    <title lang="en">NCIS: Origins S2, Ep 14</title>
+    <sub-title lang="en">S02E14</sub-title>
+    <episode-num system="xmltv_ns">1.13.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261211003000 +0800" stop="20261211012500 +0800" channel="axn">
+    <title lang="en">FBI: International S4, Ep 9</title>
+    <sub-title lang="en">S04E09</sub-title>
+    <episode-num system="xmltv_ns">3.8.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261211012500 +0800" stop="20261211022000 +0800" channel="axn">
+    <title lang="en">Coroner S4, Ep 3</title>
+    <sub-title lang="en">S04E03</sub-title>
+    <episode-num system="xmltv_ns">3.2.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261211022000 +0800" stop="20261211031500 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 5</title>
+    <sub-title lang="en">S02E05</sub-title>
+    <episode-num system="xmltv_ns">1.4.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261211031500 +0800" stop="20261211041000 +0800" channel="axn">
+    <title lang="en">NCIS: Origins S2, Ep 14</title>
+    <sub-title lang="en">S02E14</sub-title>
+    <episode-num system="xmltv_ns">1.13.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261211041000 +0800" stop="20261211050500 +0800" channel="axn">
+    <title lang="en">Elsbeth S3, Ep 18</title>
+    <sub-title lang="en">S03E18</sub-title>
+    <episode-num system="xmltv_ns">2.17.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261211050500 +0800" stop="20261211060000 +0800" channel="axn">
+    <title lang="en">Hudson &amp; Rex S7, Ep 3</title>
+    <sub-title lang="en">S07E03</sub-title>
+    <episode-num system="xmltv_ns">6.2.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261211060000 +0800" stop="20261211064500 +0800" channel="axn">
+    <title lang="en">Coroner S4, Ep 3</title>
+    <sub-title lang="en">S04E03</sub-title>
+    <episode-num system="xmltv_ns">3.2.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261211064500 +0800" stop="20261211073000 +0800" channel="axn">
+    <title lang="en">Elsbeth S3, Ep 18</title>
+    <sub-title lang="en">S03E18</sub-title>
+    <episode-num system="xmltv_ns">2.17.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261211073000 +0800" stop="20261211082000 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 5</title>
+    <sub-title lang="en">S02E05</sub-title>
+    <episode-num system="xmltv_ns">1.4.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261211082000 +0800" stop="20261211091500 +0800" channel="axn">
+    <title lang="en">NCIS: Origins S2, Ep 14</title>
+    <sub-title lang="en">S02E14</sub-title>
+    <episode-num system="xmltv_ns">1.13.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261211091500 +0800" stop="20261211101000 +0800" channel="axn">
+    <title lang="en">Hudson &amp; Rex S7, Ep 3</title>
+    <sub-title lang="en">S07E03</sub-title>
+    <episode-num system="xmltv_ns">6.2.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261211101000 +0800" stop="20261211110500 +0800" channel="axn">
+    <title lang="en">Coroner S4, Ep 3</title>
+    <sub-title lang="en">S04E03</sub-title>
+    <episode-num system="xmltv_ns">3.2.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261211110500 +0800" stop="20261211120000 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 5</title>
+    <sub-title lang="en">S02E05</sub-title>
+    <episode-num system="xmltv_ns">1.4.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261211120000 +0800" stop="20261211125000 +0800" channel="axn">
+    <title lang="en">FBI: International S4, Ep 9</title>
+    <sub-title lang="en">S04E09</sub-title>
+    <episode-num system="xmltv_ns">3.8.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261211125000 +0800" stop="20261211134500 +0800" channel="axn">
+    <title lang="en">NCIS: Origins S2, Ep 14</title>
+    <sub-title lang="en">S02E14</sub-title>
+    <episode-num system="xmltv_ns">1.13.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261211134500 +0800" stop="20261211144000 +0800" channel="axn">
+    <title lang="en">Elsbeth S3, Ep 18</title>
+    <sub-title lang="en">S03E18</sub-title>
+    <episode-num system="xmltv_ns">2.17.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261211144000 +0800" stop="20261211153000 +0800" channel="axn">
+    <title lang="en">Coroner S4, Ep 3</title>
+    <sub-title lang="en">S04E03</sub-title>
+    <episode-num system="xmltv_ns">3.2.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261211153000 +0800" stop="20261211162000 +0800" channel="axn">
+    <title lang="en">FBI: International S4, Ep 9</title>
+    <sub-title lang="en">S04E09</sub-title>
+    <episode-num system="xmltv_ns">3.8.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261211162000 +0800" stop="20261211171500 +0800" channel="axn">
+    <title lang="en">Hudson &amp; Rex S7, Ep 3</title>
+    <sub-title lang="en">S07E03</sub-title>
+    <episode-num system="xmltv_ns">6.2.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261211171500 +0800" stop="20261211180500 +0800" channel="axn">
+    <title lang="en">Elsbeth S3, Ep 19</title>
+    <sub-title lang="en">S03E19</sub-title>
+    <episode-num system="xmltv_ns">2.18.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261211180500 +0800" stop="20261211190000 +0800" channel="axn">
+    <title lang="en">Hudson &amp; Rex S7, Ep 4</title>
+    <sub-title lang="en">S07E04</sub-title>
+    <episode-num system="xmltv_ns">6.3.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261211190000 +0800" stop="20261211195500 +0800" channel="axn">
+    <title lang="en">Coroner S4, Ep 4</title>
+    <sub-title lang="en">S04E04</sub-title>
+    <episode-num system="xmltv_ns">3.3.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261211195500 +0800" stop="20261211205000 +0800" channel="axn">
+    <title lang="en">FBI: International S4, Ep 10</title>
+    <sub-title lang="en">S04E10</sub-title>
+    <episode-num system="xmltv_ns">3.9.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261211205000 +0800" stop="20261211214500 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 6</title>
+    <sub-title lang="en">S02E06</sub-title>
+    <episode-num system="xmltv_ns">1.5.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261211214500 +0800" stop="20261211224000 +0800" channel="axn">
+    <title lang="en">NCIS: Origins S2, Ep 15</title>
+    <sub-title lang="en">S02E15</sub-title>
+    <episode-num system="xmltv_ns">1.14.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261211224000 +0800" stop="20261211233500 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 6</title>
+    <sub-title lang="en">S02E06</sub-title>
+    <episode-num system="xmltv_ns">1.5.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261211233500 +0800" stop="20261212003000 +0800" channel="axn">
+    <title lang="en">NCIS: Origins S2, Ep 15</title>
+    <sub-title lang="en">S02E15</sub-title>
+    <episode-num system="xmltv_ns">1.14.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261212003000 +0800" stop="20261212012500 +0800" channel="axn">
+    <title lang="en">FBI: International S4, Ep 10</title>
+    <sub-title lang="en">S04E10</sub-title>
+    <episode-num system="xmltv_ns">3.9.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261212012500 +0800" stop="20261212022000 +0800" channel="axn">
+    <title lang="en">Coroner S4, Ep 4</title>
+    <sub-title lang="en">S04E04</sub-title>
+    <episode-num system="xmltv_ns">3.3.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261212022000 +0800" stop="20261212031500 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 6</title>
+    <sub-title lang="en">S02E06</sub-title>
+    <episode-num system="xmltv_ns">1.5.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261212031500 +0800" stop="20261212041000 +0800" channel="axn">
+    <title lang="en">NCIS: Origins S2, Ep 15</title>
+    <sub-title lang="en">S02E15</sub-title>
+    <episode-num system="xmltv_ns">1.14.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261212041000 +0800" stop="20261212050500 +0800" channel="axn">
+    <title lang="en">Elsbeth S3, Ep 19</title>
+    <sub-title lang="en">S03E19</sub-title>
+    <episode-num system="xmltv_ns">2.18.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261212050500 +0800" stop="20261212060000 +0800" channel="axn">
+    <title lang="en">Hudson &amp; Rex S7, Ep 4</title>
+    <sub-title lang="en">S07E04</sub-title>
+    <episode-num system="xmltv_ns">6.3.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261212060000 +0800" stop="20261212064500 +0800" channel="axn">
+    <title lang="en">NCIS: Origins S2, Ep 11</title>
+    <sub-title lang="en">S02E11</sub-title>
+    <episode-num system="xmltv_ns">1.10.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261212064500 +0800" stop="20261212073000 +0800" channel="axn">
+    <title lang="en">NCIS: Origins S2, Ep 12</title>
+    <sub-title lang="en">S02E12</sub-title>
+    <episode-num system="xmltv_ns">1.11.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261212073000 +0800" stop="20261212081500 +0800" channel="axn">
+    <title lang="en">FBI: International S4, Ep 6</title>
+    <sub-title lang="en">S04E06</sub-title>
+    <episode-num system="xmltv_ns">3.5.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261212081500 +0800" stop="20261212090500 +0800" channel="axn">
+    <title lang="en">FBI: International S4, Ep 7</title>
+    <sub-title lang="en">S04E07</sub-title>
+    <episode-num system="xmltv_ns">3.6.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261212090500 +0800" stop="20261212110500 +0800" channel="axn">
+    <title lang="en">Seraphim Falls</title>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261212110500 +0800" stop="20261212113500 +0800" channel="axn">
+    <title lang="en">Cyril: Simply Magic, Ep 3</title>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261212113500 +0800" stop="20261212123000 +0800" channel="axn">
+    <title lang="en">Hudson &amp; Rex S6, Ep 16</title>
+    <sub-title lang="en">S06E16</sub-title>
+    <episode-num system="xmltv_ns">5.15.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261212123000 +0800" stop="20261212133000 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 2</title>
+    <sub-title lang="en">S02E02</sub-title>
+    <episode-num system="xmltv_ns">1.1.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261212133000 +0800" stop="20261212143000 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 3</title>
+    <sub-title lang="en">S02E03</sub-title>
+    <episode-num system="xmltv_ns">1.2.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261212143000 +0800" stop="20261212170000 +0800" channel="axn">
+    <title lang="en">Taiwan Professional Basketball</title>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261212170000 +0800" stop="20261212173000 +0800" channel="axn">
+    <title lang="en">Cyril: Simply Magic, Ep 1</title>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261212173000 +0800" stop="20261212180000 +0800" channel="axn">
+    <title lang="en">Cyril: Simply Magic, Ep 2</title>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261212180000 +0800" stop="20261212190000 +0800" channel="axn">
+    <title lang="en">Hudson &amp; Rex S7, Ep 1</title>
+    <sub-title lang="en">S07E01</sub-title>
+    <episode-num system="xmltv_ns">6.0.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261212190000 +0800" stop="20261212200000 +0800" channel="axn">
+    <title lang="en">NCIS: Origins S2, Ep 11</title>
+    <sub-title lang="en">S02E11</sub-title>
+    <episode-num system="xmltv_ns">1.10.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261212200000 +0800" stop="20261212210000 +0800" channel="axn">
+    <title lang="en">NCIS: Origins S2, Ep 12</title>
+    <sub-title lang="en">S02E12</sub-title>
+    <episode-num system="xmltv_ns">1.11.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261212210000 +0800" stop="20261212215500 +0800" channel="axn">
+    <title lang="en">The Rainmaker S2, Ep 2</title>
+    <sub-title lang="en">S02E02</sub-title>
+    <episode-num system="xmltv_ns">1.1.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261212215500 +0800" stop="20261212225000 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 2</title>
+    <sub-title lang="en">S02E02</sub-title>
+    <episode-num system="xmltv_ns">1.1.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261212225000 +0800" stop="20261212234500 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 3</title>
+    <sub-title lang="en">S02E03</sub-title>
+    <episode-num system="xmltv_ns">1.2.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261212234500 +0800" stop="20261213004000 +0800" channel="axn">
+    <title lang="en">The Rainmaker S2, Ep 2</title>
+    <sub-title lang="en">S02E02</sub-title>
+    <episode-num system="xmltv_ns">1.1.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261213004000 +0800" stop="20261213024000 +0800" channel="axn">
+    <title lang="en">Seraphim Falls</title>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261213024000 +0800" stop="20261213033000 +0800" channel="axn">
+    <title lang="en">Coroner S4, Ep 3</title>
+    <sub-title lang="en">S04E03</sub-title>
+    <episode-num system="xmltv_ns">3.2.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261213033000 +0800" stop="20261213042000 +0800" channel="axn">
+    <title lang="en">FBI: International S4, Ep 6</title>
+    <sub-title lang="en">S04E06</sub-title>
+    <episode-num system="xmltv_ns">3.5.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261213042000 +0800" stop="20261213051000 +0800" channel="axn">
+    <title lang="en">FBI: International S4, Ep 7</title>
+    <sub-title lang="en">S04E07</sub-title>
+    <episode-num system="xmltv_ns">3.6.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261213051000 +0800" stop="20261213060000 +0800" channel="axn">
+    <title lang="en">FBI: International S4, Ep 8</title>
+    <sub-title lang="en">S04E08</sub-title>
+    <episode-num system="xmltv_ns">3.7.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261213060000 +0800" stop="20261213064500 +0800" channel="axn">
+    <title lang="en">NCIS: Origins S2, Ep 13</title>
+    <sub-title lang="en">S02E13</sub-title>
+    <episode-num system="xmltv_ns">1.12.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261213064500 +0800" stop="20261213073000 +0800" channel="axn">
+    <title lang="en">NCIS: Origins S2, Ep 14</title>
+    <sub-title lang="en">S02E14</sub-title>
+    <episode-num system="xmltv_ns">1.13.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261213073000 +0800" stop="20261213081500 +0800" channel="axn">
+    <title lang="en">NCIS: Origins S2, Ep 15</title>
+    <sub-title lang="en">S02E15</sub-title>
+    <episode-num system="xmltv_ns">1.14.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261213081500 +0800" stop="20261213090500 +0800" channel="axn">
+    <title lang="en">FBI: International S4, Ep 9</title>
+    <sub-title lang="en">S04E09</sub-title>
+    <episode-num system="xmltv_ns">3.8.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261213090500 +0800" stop="20261213095500 +0800" channel="axn">
+    <title lang="en">FBI: International S4, Ep 10</title>
+    <sub-title lang="en">S04E10</sub-title>
+    <episode-num system="xmltv_ns">3.9.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261213095500 +0800" stop="20261213105000 +0800" channel="axn">
+    <title lang="en">The Rainmaker S2, Ep 2</title>
+    <sub-title lang="en">S02E02</sub-title>
+    <episode-num system="xmltv_ns">1.1.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261213105000 +0800" stop="20261213114500 +0800" channel="axn">
+    <title lang="en">Hudson &amp; Rex S7, Ep 3</title>
+    <sub-title lang="en">S07E03</sub-title>
+    <episode-num system="xmltv_ns">6.2.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261213114500 +0800" stop="20261213124000 +0800" channel="axn">
+    <title lang="en">Hudson &amp; Rex S7, Ep 4</title>
+    <sub-title lang="en">S07E04</sub-title>
+    <episode-num system="xmltv_ns">6.3.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261213124000 +0800" stop="20261213133500 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 5</title>
+    <sub-title lang="en">S02E05</sub-title>
+    <episode-num system="xmltv_ns">1.4.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261213133500 +0800" stop="20261213143000 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 6</title>
+    <sub-title lang="en">S02E06</sub-title>
+    <episode-num system="xmltv_ns">1.5.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261213143000 +0800" stop="20261213170000 +0800" channel="axn">
+    <title lang="en">Taiwan Professional Basketball</title>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261213170000 +0800" stop="20261213173000 +0800" channel="axn">
+    <title lang="en">Cyril: Simply Magic, Ep 3</title>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261213173000 +0800" stop="20261213180000 +0800" channel="axn">
+    <title lang="en">Cyril: Simply Magic, Ep 4</title>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261213180000 +0800" stop="20261213190000 +0800" channel="axn">
+    <title lang="en">Elsbeth S3, Ep 19</title>
+    <sub-title lang="en">S03E19</sub-title>
+    <episode-num system="xmltv_ns">2.18.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261213190000 +0800" stop="20261213200000 +0800" channel="axn">
+    <title lang="en">NCIS: Origins S2, Ep 14</title>
+    <sub-title lang="en">S02E14</sub-title>
+    <episode-num system="xmltv_ns">1.13.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261213200000 +0800" stop="20261213210000 +0800" channel="axn">
+    <title lang="en">NCIS: Origins S2, Ep 15</title>
+    <sub-title lang="en">S02E15</sub-title>
+    <episode-num system="xmltv_ns">1.14.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261213210000 +0800" stop="20261213233000 +0800" channel="axn">
+    <title lang="en">Ambulance</title>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261213233000 +0800" stop="20261214002500 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 5</title>
+    <sub-title lang="en">S02E05</sub-title>
+    <episode-num system="xmltv_ns">1.4.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261214002500 +0800" stop="20261214012000 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 6</title>
+    <sub-title lang="en">S02E06</sub-title>
+    <episode-num system="xmltv_ns">1.5.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261214012000 +0800" stop="20261214021000 +0800" channel="axn">
+    <title lang="en">Elsbeth S3, Ep 17</title>
+    <sub-title lang="en">S03E17</sub-title>
+    <episode-num system="xmltv_ns">2.16.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261214021000 +0800" stop="20261214030000 +0800" channel="axn">
+    <title lang="en">Elsbeth S3, Ep 18</title>
+    <sub-title lang="en">S03E18</sub-title>
+    <episode-num system="xmltv_ns">2.17.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261214030000 +0800" stop="20261214033000 +0800" channel="axn">
+    <title lang="en">Cyril: Simply Magic, Ep 4</title>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261214033000 +0800" stop="20261214042000 +0800" channel="axn">
+    <title lang="en">The Rainmaker S2, Ep 2</title>
+    <sub-title lang="en">S02E02</sub-title>
+    <episode-num system="xmltv_ns">1.1.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261214042000 +0800" stop="20261214051000 +0800" channel="axn">
+    <title lang="en">FBI: International S4, Ep 9</title>
+    <sub-title lang="en">S04E09</sub-title>
+    <episode-num system="xmltv_ns">3.8.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261214051000 +0800" stop="20261214060000 +0800" channel="axn">
+    <title lang="en">FBI: International S4, Ep 10</title>
+    <sub-title lang="en">S04E10</sub-title>
+    <episode-num system="xmltv_ns">3.9.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261214060000 +0800" stop="20261214064500 +0800" channel="axn">
+    <title lang="en">Coroner S4, Ep 4</title>
+    <sub-title lang="en">S04E04</sub-title>
+    <episode-num system="xmltv_ns">3.3.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261214064500 +0800" stop="20261214073000 +0800" channel="axn">
+    <title lang="en">Elsbeth S3, Ep 19</title>
+    <sub-title lang="en">S03E19</sub-title>
+    <episode-num system="xmltv_ns">2.18.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261214073000 +0800" stop="20261214082000 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 6</title>
+    <sub-title lang="en">S02E06</sub-title>
+    <episode-num system="xmltv_ns">1.5.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261214082000 +0800" stop="20261214091500 +0800" channel="axn">
+    <title lang="en">NCIS: Origins S2, Ep 15</title>
+    <sub-title lang="en">S02E15</sub-title>
+    <episode-num system="xmltv_ns">1.14.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261214091500 +0800" stop="20261214101000 +0800" channel="axn">
+    <title lang="en">Hudson &amp; Rex S7, Ep 4</title>
+    <sub-title lang="en">S07E04</sub-title>
+    <episode-num system="xmltv_ns">6.3.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261214101000 +0800" stop="20261214110500 +0800" channel="axn">
+    <title lang="en">Coroner S4, Ep 4</title>
+    <sub-title lang="en">S04E04</sub-title>
+    <episode-num system="xmltv_ns">3.3.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261214110500 +0800" stop="20261214120000 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 6</title>
+    <sub-title lang="en">S02E06</sub-title>
+    <episode-num system="xmltv_ns">1.5.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261214120000 +0800" stop="20261214125000 +0800" channel="axn">
+    <title lang="en">FBI: International S4, Ep 10</title>
+    <sub-title lang="en">S04E10</sub-title>
+    <episode-num system="xmltv_ns">3.9.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261214125000 +0800" stop="20261214134000 +0800" channel="axn">
+    <title lang="en">NCIS: Origins S2, Ep 15</title>
+    <sub-title lang="en">S02E15</sub-title>
+    <episode-num system="xmltv_ns">1.14.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261214134000 +0800" stop="20261214143500 +0800" channel="axn">
+    <title lang="en">Elsbeth S3, Ep 19</title>
+    <sub-title lang="en">S03E19</sub-title>
+    <episode-num system="xmltv_ns">2.18.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261214143500 +0800" stop="20261214153000 +0800" channel="axn">
+    <title lang="en">Coroner S4, Ep 4</title>
+    <sub-title lang="en">S04E04</sub-title>
+    <episode-num system="xmltv_ns">3.3.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261214153000 +0800" stop="20261214162000 +0800" channel="axn">
+    <title lang="en">FBI: International S4, Ep 10</title>
+    <sub-title lang="en">S04E10</sub-title>
+    <episode-num system="xmltv_ns">3.9.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261214162000 +0800" stop="20261214171500 +0800" channel="axn">
+    <title lang="en">Hudson &amp; Rex S7, Ep 4</title>
+    <sub-title lang="en">S07E04</sub-title>
+    <episode-num system="xmltv_ns">6.3.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261214171500 +0800" stop="20261214180500 +0800" channel="axn">
+    <title lang="en">Elsbeth S3, Ep 20</title>
+    <sub-title lang="en">S03E20</sub-title>
+    <episode-num system="xmltv_ns">2.19.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261214180500 +0800" stop="20261214190000 +0800" channel="axn">
+    <title lang="en">Hudson &amp; Rex S7, Ep 5</title>
+    <sub-title lang="en">S07E05</sub-title>
+    <episode-num system="xmltv_ns">6.4.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261214190000 +0800" stop="20261214195500 +0800" channel="axn">
+    <title lang="en">Coroner S4, Ep 5</title>
+    <sub-title lang="en">S04E05</sub-title>
+    <episode-num system="xmltv_ns">3.4.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261214195500 +0800" stop="20261214205000 +0800" channel="axn">
+    <title lang="en">FBI: International S4, Ep 11</title>
+    <sub-title lang="en">S04E11</sub-title>
+    <episode-num system="xmltv_ns">3.10.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261214205000 +0800" stop="20261214214500 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 7</title>
+    <sub-title lang="en">S02E07</sub-title>
+    <episode-num system="xmltv_ns">1.6.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261214214500 +0800" stop="20261214224000 +0800" channel="axn">
+    <title lang="en">NCIS: Origins S2, Ep 16</title>
+    <sub-title lang="en">S02E16</sub-title>
+    <episode-num system="xmltv_ns">1.15.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261214224000 +0800" stop="20261214233500 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 7</title>
+    <sub-title lang="en">S02E07</sub-title>
+    <episode-num system="xmltv_ns">1.6.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261214233500 +0800" stop="20261215003000 +0800" channel="axn">
+    <title lang="en">NCIS: Origins S2, Ep 16</title>
+    <sub-title lang="en">S02E16</sub-title>
+    <episode-num system="xmltv_ns">1.15.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261215003000 +0800" stop="20261215012500 +0800" channel="axn">
+    <title lang="en">FBI: International S4, Ep 11</title>
+    <sub-title lang="en">S04E11</sub-title>
+    <episode-num system="xmltv_ns">3.10.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261215012500 +0800" stop="20261215022000 +0800" channel="axn">
+    <title lang="en">Coroner S4, Ep 5</title>
+    <sub-title lang="en">S04E05</sub-title>
+    <episode-num system="xmltv_ns">3.4.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261215022000 +0800" stop="20261215031500 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 7</title>
+    <sub-title lang="en">S02E07</sub-title>
+    <episode-num system="xmltv_ns">1.6.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261215031500 +0800" stop="20261215041000 +0800" channel="axn">
+    <title lang="en">NCIS: Origins S2, Ep 16</title>
+    <sub-title lang="en">S02E16</sub-title>
+    <episode-num system="xmltv_ns">1.15.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261215041000 +0800" stop="20261215050500 +0800" channel="axn">
+    <title lang="en">Elsbeth S3, Ep 20</title>
+    <sub-title lang="en">S03E20</sub-title>
+    <episode-num system="xmltv_ns">2.19.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261215050500 +0800" stop="20261215060000 +0800" channel="axn">
+    <title lang="en">Hudson &amp; Rex S7, Ep 5</title>
+    <sub-title lang="en">S07E05</sub-title>
+    <episode-num system="xmltv_ns">6.4.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261215060000 +0800" stop="20261215064500 +0800" channel="axn">
+    <title lang="en">Coroner S4, Ep 5</title>
+    <sub-title lang="en">S04E05</sub-title>
+    <episode-num system="xmltv_ns">3.4.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261215064500 +0800" stop="20261215073000 +0800" channel="axn">
+    <title lang="en">Elsbeth S3, Ep 20</title>
+    <sub-title lang="en">S03E20</sub-title>
+    <episode-num system="xmltv_ns">2.19.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261215073000 +0800" stop="20261215082500 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 7</title>
+    <sub-title lang="en">S02E07</sub-title>
+    <episode-num system="xmltv_ns">1.6.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261215082500 +0800" stop="20261215092000 +0800" channel="axn">
+    <title lang="en">NCIS: Origins S2, Ep 16</title>
+    <sub-title lang="en">S02E16</sub-title>
+    <episode-num system="xmltv_ns">1.15.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261215092000 +0800" stop="20261215101500 +0800" channel="axn">
+    <title lang="en">Hudson &amp; Rex S7, Ep 5</title>
+    <sub-title lang="en">S07E05</sub-title>
+    <episode-num system="xmltv_ns">6.4.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261215101500 +0800" stop="20261215111000 +0800" channel="axn">
+    <title lang="en">Coroner S4, Ep 5</title>
+    <sub-title lang="en">S04E05</sub-title>
+    <episode-num system="xmltv_ns">3.4.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261215111000 +0800" stop="20261215121000 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 7</title>
+    <sub-title lang="en">S02E07</sub-title>
+    <episode-num system="xmltv_ns">1.6.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261215121000 +0800" stop="20261215130500 +0800" channel="axn">
+    <title lang="en">FBI: International S4, Ep 11</title>
+    <sub-title lang="en">S04E11</sub-title>
+    <episode-num system="xmltv_ns">3.10.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261215130500 +0800" stop="20261215140000 +0800" channel="axn">
+    <title lang="en">NCIS: Origins S2, Ep 16</title>
+    <sub-title lang="en">S02E16</sub-title>
+    <episode-num system="xmltv_ns">1.15.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261215140000 +0800" stop="20261215145500 +0800" channel="axn">
+    <title lang="en">Elsbeth S3, Ep 20</title>
+    <sub-title lang="en">S03E20</sub-title>
+    <episode-num system="xmltv_ns">2.19.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261215145500 +0800" stop="20261215155000 +0800" channel="axn">
+    <title lang="en">Coroner S4, Ep 5</title>
+    <sub-title lang="en">S04E05</sub-title>
+    <episode-num system="xmltv_ns">3.4.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261215155000 +0800" stop="20261215164500 +0800" channel="axn">
+    <title lang="en">Hudson &amp; Rex S7, Ep 5</title>
+    <sub-title lang="en">S07E05</sub-title>
+    <episode-num system="xmltv_ns">6.4.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261215164500 +0800" stop="20261215180500 +0800" channel="axn">
+    <title lang="en">The Traitors USA S3, Ep 1</title>
+    <sub-title lang="en">S03E01</sub-title>
+    <episode-num system="xmltv_ns">2.0.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261215180500 +0800" stop="20261215190000 +0800" channel="axn">
+    <title lang="en">Hudson &amp; Rex S7, Ep 6</title>
+    <sub-title lang="en">S07E06</sub-title>
+    <episode-num system="xmltv_ns">6.5.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261215190000 +0800" stop="20261215195500 +0800" channel="axn">
+    <title lang="en">Coroner S4, Ep 6</title>
+    <sub-title lang="en">S04E06</sub-title>
+    <episode-num system="xmltv_ns">3.5.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261215195500 +0800" stop="20261215205000 +0800" channel="axn">
+    <title lang="en">FBI: International S4, Ep 12</title>
+    <sub-title lang="en">S04E12</sub-title>
+    <episode-num system="xmltv_ns">3.11.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261215205000 +0800" stop="20261215214500 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 8</title>
+    <sub-title lang="en">S02E08</sub-title>
+    <episode-num system="xmltv_ns">1.7.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261215214500 +0800" stop="20261215224000 +0800" channel="axn">
+    <title lang="en">NCIS: Origins S2, Ep 17</title>
+    <sub-title lang="en">S02E17</sub-title>
+    <episode-num system="xmltv_ns">1.16.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261215224000 +0800" stop="20261215233500 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 8</title>
+    <sub-title lang="en">S02E08</sub-title>
+    <episode-num system="xmltv_ns">1.7.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261215233500 +0800" stop="20261216003000 +0800" channel="axn">
+    <title lang="en">NCIS: Origins S2, Ep 17</title>
+    <sub-title lang="en">S02E17</sub-title>
+    <episode-num system="xmltv_ns">1.16.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261216003000 +0800" stop="20261216012500 +0800" channel="axn">
+    <title lang="en">FBI: International S4, Ep 12</title>
+    <sub-title lang="en">S04E12</sub-title>
+    <episode-num system="xmltv_ns">3.11.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261216012500 +0800" stop="20261216022000 +0800" channel="axn">
+    <title lang="en">Coroner S4, Ep 6</title>
+    <sub-title lang="en">S04E06</sub-title>
+    <episode-num system="xmltv_ns">3.5.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261216022000 +0800" stop="20261216031500 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 8</title>
+    <sub-title lang="en">S02E08</sub-title>
+    <episode-num system="xmltv_ns">1.7.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261216031500 +0800" stop="20261216034500 +0800" channel="axn">
+    <title lang="en">Cyril: Simply Magic, Ep 1</title>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261216034500 +0800" stop="20261216050500 +0800" channel="axn">
+    <title lang="en">The Traitors USA S3, Ep 1</title>
+    <sub-title lang="en">S03E01</sub-title>
+    <episode-num system="xmltv_ns">2.0.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261216050500 +0800" stop="20261216060000 +0800" channel="axn">
+    <title lang="en">Hudson &amp; Rex S7, Ep 6</title>
+    <sub-title lang="en">S07E06</sub-title>
+    <episode-num system="xmltv_ns">6.5.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261216060000 +0800" stop="20261216064500 +0800" channel="axn">
+    <title lang="en">Coroner S4, Ep 6</title>
+    <sub-title lang="en">S04E06</sub-title>
+    <episode-num system="xmltv_ns">3.5.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261216064500 +0800" stop="20261216073500 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 8</title>
+    <sub-title lang="en">S02E08</sub-title>
+    <episode-num system="xmltv_ns">1.7.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261216073500 +0800" stop="20261216082000 +0800" channel="axn">
+    <title lang="en">NCIS: Origins S2, Ep 17</title>
+    <sub-title lang="en">S02E17</sub-title>
+    <episode-num system="xmltv_ns">1.16.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261216082000 +0800" stop="20261216091500 +0800" channel="axn">
+    <title lang="en">Hudson &amp; Rex S7, Ep 6</title>
+    <sub-title lang="en">S07E06</sub-title>
+    <episode-num system="xmltv_ns">6.5.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261216091500 +0800" stop="20261216100500 +0800" channel="axn">
+    <title lang="en">Coroner S4, Ep 6</title>
+    <sub-title lang="en">S04E06</sub-title>
+    <episode-num system="xmltv_ns">3.5.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261216100500 +0800" stop="20261216110000 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 8</title>
+    <sub-title lang="en">S02E08</sub-title>
+    <episode-num system="xmltv_ns">1.7.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261216110000 +0800" stop="20261216115000 +0800" channel="axn">
+    <title lang="en">FBI: International S4, Ep 12</title>
+    <sub-title lang="en">S04E12</sub-title>
+    <episode-num system="xmltv_ns">3.11.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261216115000 +0800" stop="20261216124000 +0800" channel="axn">
+    <title lang="en">NCIS: Origins S2, Ep 17</title>
+    <sub-title lang="en">S02E17</sub-title>
+    <episode-num system="xmltv_ns">1.16.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261216124000 +0800" stop="20261216140000 +0800" channel="axn">
+    <title lang="en">The Traitors USA S3, Ep 1</title>
+    <sub-title lang="en">S03E01</sub-title>
+    <episode-num system="xmltv_ns">2.0.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261216140000 +0800" stop="20261216145500 +0800" channel="axn">
+    <title lang="en">Coroner S4, Ep 6</title>
+    <sub-title lang="en">S04E06</sub-title>
+    <episode-num system="xmltv_ns">3.5.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261216145500 +0800" stop="20261216155000 +0800" channel="axn">
+    <title lang="en">FBI: International S4, Ep 12</title>
+    <sub-title lang="en">S04E12</sub-title>
+    <episode-num system="xmltv_ns">3.11.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261216155000 +0800" stop="20261216164500 +0800" channel="axn">
+    <title lang="en">Hudson &amp; Rex S7, Ep 6</title>
+    <sub-title lang="en">S07E06</sub-title>
+    <episode-num system="xmltv_ns">6.5.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261216164500 +0800" stop="20261216180500 +0800" channel="axn">
+    <title lang="en">The Traitors USA S3, Ep 2</title>
+    <sub-title lang="en">S03E02</sub-title>
+    <episode-num system="xmltv_ns">2.1.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261216180500 +0800" stop="20261216190000 +0800" channel="axn">
+    <title lang="en">Hudson &amp; Rex S7, Ep 7</title>
+    <sub-title lang="en">S07E07</sub-title>
+    <episode-num system="xmltv_ns">6.6.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261216190000 +0800" stop="20261216195500 +0800" channel="axn">
+    <title lang="en">Coroner S4, Ep 7</title>
+    <sub-title lang="en">S04E07</sub-title>
+    <episode-num system="xmltv_ns">3.6.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261216195500 +0800" stop="20261216205000 +0800" channel="axn">
+    <title lang="en">FBI: International S4, Ep 13</title>
+    <sub-title lang="en">S04E13</sub-title>
+    <episode-num system="xmltv_ns">3.12.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261216205000 +0800" stop="20261216214500 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 9</title>
+    <sub-title lang="en">S02E09</sub-title>
+    <episode-num system="xmltv_ns">1.8.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261216214500 +0800" stop="20261216224000 +0800" channel="axn">
+    <title lang="en">NCIS: Origins S2, Ep 18</title>
+    <sub-title lang="en">S02E18</sub-title>
+    <episode-num system="xmltv_ns">1.17.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261216224000 +0800" stop="20261216233500 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 9</title>
+    <sub-title lang="en">S02E09</sub-title>
+    <episode-num system="xmltv_ns">1.8.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261216233500 +0800" stop="20261217003000 +0800" channel="axn">
+    <title lang="en">NCIS: Origins S2, Ep 18</title>
+    <sub-title lang="en">S02E18</sub-title>
+    <episode-num system="xmltv_ns">1.17.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261217003000 +0800" stop="20261217012500 +0800" channel="axn">
+    <title lang="en">FBI: International S4, Ep 13</title>
+    <sub-title lang="en">S04E13</sub-title>
+    <episode-num system="xmltv_ns">3.12.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261217012500 +0800" stop="20261217022000 +0800" channel="axn">
+    <title lang="en">Coroner S4, Ep 7</title>
+    <sub-title lang="en">S04E07</sub-title>
+    <episode-num system="xmltv_ns">3.6.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261217022000 +0800" stop="20261217031500 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 9</title>
+    <sub-title lang="en">S02E09</sub-title>
+    <episode-num system="xmltv_ns">1.8.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261217031500 +0800" stop="20261217034500 +0800" channel="axn">
+    <title lang="en">Cyril: Simply Magic, Ep 2</title>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261217034500 +0800" stop="20261217050500 +0800" channel="axn">
+    <title lang="en">The Traitors USA S3, Ep 2</title>
+    <sub-title lang="en">S03E02</sub-title>
+    <episode-num system="xmltv_ns">2.1.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261217050500 +0800" stop="20261217060000 +0800" channel="axn">
+    <title lang="en">Hudson &amp; Rex S7, Ep 7</title>
+    <sub-title lang="en">S07E07</sub-title>
+    <episode-num system="xmltv_ns">6.6.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261217060000 +0800" stop="20261217064500 +0800" channel="axn">
+    <title lang="en">Coroner S4, Ep 7</title>
+    <sub-title lang="en">S04E07</sub-title>
+    <episode-num system="xmltv_ns">3.6.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261217064500 +0800" stop="20261217073500 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 9</title>
+    <sub-title lang="en">S02E09</sub-title>
+    <episode-num system="xmltv_ns">1.8.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261217073500 +0800" stop="20261217082000 +0800" channel="axn">
+    <title lang="en">NCIS: Origins S2, Ep 18</title>
+    <sub-title lang="en">S02E18</sub-title>
+    <episode-num system="xmltv_ns">1.17.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261217082000 +0800" stop="20261217091500 +0800" channel="axn">
+    <title lang="en">Hudson &amp; Rex S7, Ep 7</title>
+    <sub-title lang="en">S07E07</sub-title>
+    <episode-num system="xmltv_ns">6.6.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261217091500 +0800" stop="20261217100500 +0800" channel="axn">
+    <title lang="en">Coroner S4, Ep 7</title>
+    <sub-title lang="en">S04E07</sub-title>
+    <episode-num system="xmltv_ns">3.6.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261217100500 +0800" stop="20261217110000 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 9</title>
+    <sub-title lang="en">S02E09</sub-title>
+    <episode-num system="xmltv_ns">1.8.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261217110000 +0800" stop="20261217115000 +0800" channel="axn">
+    <title lang="en">FBI: International S4, Ep 13</title>
+    <sub-title lang="en">S04E13</sub-title>
+    <episode-num system="xmltv_ns">3.12.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261217115000 +0800" stop="20261217124000 +0800" channel="axn">
+    <title lang="en">NCIS: Origins S2, Ep 18</title>
+    <sub-title lang="en">S02E18</sub-title>
+    <episode-num system="xmltv_ns">1.17.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261217124000 +0800" stop="20261217140000 +0800" channel="axn">
+    <title lang="en">The Traitors USA S3, Ep 2</title>
+    <sub-title lang="en">S03E02</sub-title>
+    <episode-num system="xmltv_ns">2.1.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261217140000 +0800" stop="20261217145500 +0800" channel="axn">
+    <title lang="en">Coroner S4, Ep 7</title>
+    <sub-title lang="en">S04E07</sub-title>
+    <episode-num system="xmltv_ns">3.6.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261217145500 +0800" stop="20261217155000 +0800" channel="axn">
+    <title lang="en">FBI: International S4, Ep 13</title>
+    <sub-title lang="en">S04E13</sub-title>
+    <episode-num system="xmltv_ns">3.12.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261217155000 +0800" stop="20261217164500 +0800" channel="axn">
+    <title lang="en">Hudson &amp; Rex S7, Ep 7</title>
+    <sub-title lang="en">S07E07</sub-title>
+    <episode-num system="xmltv_ns">6.6.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261217164500 +0800" stop="20261217180500 +0800" channel="axn">
+    <title lang="en">The Traitors USA S3, Ep 3</title>
+    <sub-title lang="en">S03E03</sub-title>
+    <episode-num system="xmltv_ns">2.2.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261217180500 +0800" stop="20261217190000 +0800" channel="axn">
+    <title lang="en">Hudson &amp; Rex S7, Ep 8</title>
+    <sub-title lang="en">S07E08</sub-title>
+    <episode-num system="xmltv_ns">6.7.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261217190000 +0800" stop="20261217195500 +0800" channel="axn">
+    <title lang="en">Coroner S4, Ep 8</title>
+    <sub-title lang="en">S04E08</sub-title>
+    <episode-num system="xmltv_ns">3.7.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261217195500 +0800" stop="20261217205000 +0800" channel="axn">
+    <title lang="en">FBI: International S4, Ep 14</title>
+    <sub-title lang="en">S04E14</sub-title>
+    <episode-num system="xmltv_ns">3.13.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261217205000 +0800" stop="20261217214500 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 10</title>
+    <sub-title lang="en">S02E10</sub-title>
+    <episode-num system="xmltv_ns">1.9.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261217214500 +0800" stop="20261217224000 +0800" channel="axn">
+    <title lang="en">Doc S1, Ep 1</title>
+    <sub-title lang="en">S01E01</sub-title>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261217224000 +0800" stop="20261217233500 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 10</title>
+    <sub-title lang="en">S02E10</sub-title>
+    <episode-num system="xmltv_ns">1.9.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261217233500 +0800" stop="20261218003000 +0800" channel="axn">
+    <title lang="en">Doc S1, Ep 1</title>
+    <sub-title lang="en">S01E01</sub-title>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261218003000 +0800" stop="20261218012500 +0800" channel="axn">
+    <title lang="en">FBI: International S4, Ep 14</title>
+    <sub-title lang="en">S04E14</sub-title>
+    <episode-num system="xmltv_ns">3.13.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261218012500 +0800" stop="20261218022000 +0800" channel="axn">
+    <title lang="en">Coroner S4, Ep 8</title>
+    <sub-title lang="en">S04E08</sub-title>
+    <episode-num system="xmltv_ns">3.7.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261218022000 +0800" stop="20261218031500 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 10</title>
+    <sub-title lang="en">S02E10</sub-title>
+    <episode-num system="xmltv_ns">1.9.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261218031500 +0800" stop="20261218034500 +0800" channel="axn">
+    <title lang="en">Cyril: Simply Magic, Ep 3</title>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261218034500 +0800" stop="20261218050500 +0800" channel="axn">
+    <title lang="en">The Traitors USA S3, Ep 3</title>
+    <sub-title lang="en">S03E03</sub-title>
+    <episode-num system="xmltv_ns">2.2.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261218050500 +0800" stop="20261218060000 +0800" channel="axn">
+    <title lang="en">Hudson &amp; Rex S7, Ep 8</title>
+    <sub-title lang="en">S07E08</sub-title>
+    <episode-num system="xmltv_ns">6.7.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261218060000 +0800" stop="20261218064500 +0800" channel="axn">
+    <title lang="en">Coroner S4, Ep 8</title>
+    <sub-title lang="en">S04E08</sub-title>
+    <episode-num system="xmltv_ns">3.7.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261218064500 +0800" stop="20261218073500 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 10</title>
+    <sub-title lang="en">S02E10</sub-title>
+    <episode-num system="xmltv_ns">1.9.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261218073500 +0800" stop="20261218082000 +0800" channel="axn">
+    <title lang="en">Doc S1, Ep 1</title>
+    <sub-title lang="en">S01E01</sub-title>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261218082000 +0800" stop="20261218091500 +0800" channel="axn">
+    <title lang="en">Hudson &amp; Rex S7, Ep 8</title>
+    <sub-title lang="en">S07E08</sub-title>
+    <episode-num system="xmltv_ns">6.7.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261218091500 +0800" stop="20261218100500 +0800" channel="axn">
+    <title lang="en">Coroner S4, Ep 8</title>
+    <sub-title lang="en">S04E08</sub-title>
+    <episode-num system="xmltv_ns">3.7.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261218100500 +0800" stop="20261218110000 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 10</title>
+    <sub-title lang="en">S02E10</sub-title>
+    <episode-num system="xmltv_ns">1.9.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261218110000 +0800" stop="20261218115000 +0800" channel="axn">
+    <title lang="en">FBI: International S4, Ep 14</title>
+    <sub-title lang="en">S04E14</sub-title>
+    <episode-num system="xmltv_ns">3.13.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261218115000 +0800" stop="20261218124500 +0800" channel="axn">
+    <title lang="en">Doc S1, Ep 1</title>
+    <sub-title lang="en">S01E01</sub-title>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261218124500 +0800" stop="20261218140500 +0800" channel="axn">
+    <title lang="en">The Traitors USA S3, Ep 3</title>
+    <sub-title lang="en">S03E03</sub-title>
+    <episode-num system="xmltv_ns">2.2.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261218140500 +0800" stop="20261218150000 +0800" channel="axn">
+    <title lang="en">Coroner S4, Ep 8</title>
+    <sub-title lang="en">S04E08</sub-title>
+    <episode-num system="xmltv_ns">3.7.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261218150000 +0800" stop="20261218155000 +0800" channel="axn">
+    <title lang="en">FBI: International S4, Ep 14</title>
+    <sub-title lang="en">S04E14</sub-title>
+    <episode-num system="xmltv_ns">3.13.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261218155000 +0800" stop="20261218164500 +0800" channel="axn">
+    <title lang="en">Hudson &amp; Rex S7, Ep 8</title>
+    <sub-title lang="en">S07E08</sub-title>
+    <episode-num system="xmltv_ns">6.7.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261218164500 +0800" stop="20261218180500 +0800" channel="axn">
+    <title lang="en">The Traitors USA S3, Ep 4</title>
+    <sub-title lang="en">S03E04</sub-title>
+    <episode-num system="xmltv_ns">2.3.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261218180500 +0800" stop="20261218190000 +0800" channel="axn">
+    <title lang="en">Hudson &amp; Rex S8, Ep 1</title>
+    <sub-title lang="en">S08E01</sub-title>
+    <episode-num system="xmltv_ns">7.0.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261218190000 +0800" stop="20261218195500 +0800" channel="axn">
+    <title lang="en">Coroner S4, Ep 9</title>
+    <sub-title lang="en">S04E09</sub-title>
+    <episode-num system="xmltv_ns">3.8.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261218195500 +0800" stop="20261218205000 +0800" channel="axn">
+    <title lang="en">FBI: International S4, Ep 15</title>
+    <sub-title lang="en">S04E15</sub-title>
+    <episode-num system="xmltv_ns">3.14.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261218205000 +0800" stop="20261218214500 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 11</title>
+    <sub-title lang="en">S02E11</sub-title>
+    <episode-num system="xmltv_ns">1.10.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261218214500 +0800" stop="20261218224000 +0800" channel="axn">
+    <title lang="en">Doc S1, Ep 2</title>
+    <sub-title lang="en">S01E02</sub-title>
+    <episode-num system="xmltv_ns">0.1.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261218224000 +0800" stop="20261218233500 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 11</title>
+    <sub-title lang="en">S02E11</sub-title>
+    <episode-num system="xmltv_ns">1.10.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261218233500 +0800" stop="20261219003000 +0800" channel="axn">
+    <title lang="en">Doc S1, Ep 2</title>
+    <sub-title lang="en">S01E02</sub-title>
+    <episode-num system="xmltv_ns">0.1.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261219003000 +0800" stop="20261219012500 +0800" channel="axn">
+    <title lang="en">FBI: International S4, Ep 15</title>
+    <sub-title lang="en">S04E15</sub-title>
+    <episode-num system="xmltv_ns">3.14.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261219012500 +0800" stop="20261219022000 +0800" channel="axn">
+    <title lang="en">Coroner S4, Ep 9</title>
+    <sub-title lang="en">S04E09</sub-title>
+    <episode-num system="xmltv_ns">3.8.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261219022000 +0800" stop="20261219031500 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 11</title>
+    <sub-title lang="en">S02E11</sub-title>
+    <episode-num system="xmltv_ns">1.10.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261219031500 +0800" stop="20261219034500 +0800" channel="axn">
+    <title lang="en">Cyril: Simply Magic, Ep 4</title>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261219034500 +0800" stop="20261219050500 +0800" channel="axn">
+    <title lang="en">The Traitors USA S3, Ep 4</title>
+    <sub-title lang="en">S03E04</sub-title>
+    <episode-num system="xmltv_ns">2.3.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261219050500 +0800" stop="20261219060000 +0800" channel="axn">
+    <title lang="en">Hudson &amp; Rex S8, Ep 1</title>
+    <sub-title lang="en">S08E01</sub-title>
+    <episode-num system="xmltv_ns">7.0.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261219060000 +0800" stop="20261219064500 +0800" channel="axn">
+    <title lang="en">NCIS: Origins S2, Ep 16</title>
+    <sub-title lang="en">S02E16</sub-title>
+    <episode-num system="xmltv_ns">1.15.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261219064500 +0800" stop="20261219073000 +0800" channel="axn">
+    <title lang="en">NCIS: Origins S2, Ep 17</title>
+    <sub-title lang="en">S02E17</sub-title>
+    <episode-num system="xmltv_ns">1.16.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261219073000 +0800" stop="20261219081500 +0800" channel="axn">
+    <title lang="en">FBI: International S4, Ep 11</title>
+    <sub-title lang="en">S04E11</sub-title>
+    <episode-num system="xmltv_ns">3.10.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261219081500 +0800" stop="20261219091000 +0800" channel="axn">
+    <title lang="en">FBI: International S4, Ep 12</title>
+    <sub-title lang="en">S04E12</sub-title>
+    <episode-num system="xmltv_ns">3.11.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261219091000 +0800" stop="20261219114000 +0800" channel="axn">
+    <title lang="en">Ambulance</title>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261219114000 +0800" stop="20261219124000 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 7</title>
+    <sub-title lang="en">S02E07</sub-title>
+    <episode-num system="xmltv_ns">1.6.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261219124000 +0800" stop="20261219133500 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 8</title>
+    <sub-title lang="en">S02E08</sub-title>
+    <episode-num system="xmltv_ns">1.7.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261219133500 +0800" stop="20261219143000 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 9</title>
+    <sub-title lang="en">S02E09</sub-title>
+    <episode-num system="xmltv_ns">1.8.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261219143000 +0800" stop="20261219170000 +0800" channel="axn">
+    <title lang="en">Taiwan Professional Basketball</title>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261219170000 +0800" stop="20261219173000 +0800" channel="axn">
+    <title lang="en">Cyril: Simply Magic, Ep 5</title>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261219173000 +0800" stop="20261219180000 +0800" channel="axn">
+    <title lang="en">Cyril: Simply Magic, Ep 6</title>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261219180000 +0800" stop="20261219190000 +0800" channel="axn">
+    <title lang="en">Hudson &amp; Rex S7, Ep 5</title>
+    <sub-title lang="en">S07E05</sub-title>
+    <episode-num system="xmltv_ns">6.4.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261219190000 +0800" stop="20261219200000 +0800" channel="axn">
+    <title lang="en">Hudson &amp; Rex S7, Ep 6</title>
+    <sub-title lang="en">S07E06</sub-title>
+    <episode-num system="xmltv_ns">6.5.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261219200000 +0800" stop="20261219210000 +0800" channel="axn">
+    <title lang="en">Hudson &amp; Rex S7, Ep 7</title>
+    <sub-title lang="en">S07E07</sub-title>
+    <episode-num system="xmltv_ns">6.6.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261219210000 +0800" stop="20261219215500 +0800" channel="axn">
+    <title lang="en">The Rainmaker S2, Ep 3</title>
+    <sub-title lang="en">S02E03</sub-title>
+    <episode-num system="xmltv_ns">1.2.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261219215500 +0800" stop="20261219225000 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 7</title>
+    <sub-title lang="en">S02E07</sub-title>
+    <episode-num system="xmltv_ns">1.6.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261219225000 +0800" stop="20261219235000 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 8</title>
+    <sub-title lang="en">S02E08</sub-title>
+    <episode-num system="xmltv_ns">1.7.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261219235000 +0800" stop="20261220004500 +0800" channel="axn">
+    <title lang="en">The Rainmaker S2, Ep 3</title>
+    <sub-title lang="en">S02E03</sub-title>
+    <episode-num system="xmltv_ns">1.2.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261220004500 +0800" stop="20261220031500 +0800" channel="axn">
+    <title lang="en">Ambulance</title>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261220031500 +0800" stop="20261220041000 +0800" channel="axn">
+    <title lang="en">FBI: International S4, Ep 11</title>
+    <sub-title lang="en">S04E11</sub-title>
+    <episode-num system="xmltv_ns">3.10.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261220041000 +0800" stop="20261220050500 +0800" channel="axn">
+    <title lang="en">FBI: International S4, Ep 12</title>
+    <sub-title lang="en">S04E12</sub-title>
+    <episode-num system="xmltv_ns">3.11.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261220050500 +0800" stop="20261220060000 +0800" channel="axn">
+    <title lang="en">FBI: International S4, Ep 13</title>
+    <sub-title lang="en">S04E13</sub-title>
+    <episode-num system="xmltv_ns">3.12.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261220060000 +0800" stop="20261220064500 +0800" channel="axn">
+    <title lang="en">NCIS: Origins S2, Ep 18</title>
+    <sub-title lang="en">S02E18</sub-title>
+    <episode-num system="xmltv_ns">1.17.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261220064500 +0800" stop="20261220073000 +0800" channel="axn">
+    <title lang="en">Doc S1, Ep 1</title>
+    <sub-title lang="en">S01E01</sub-title>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261220073000 +0800" stop="20261220081500 +0800" channel="axn">
+    <title lang="en">Doc S1, Ep 2</title>
+    <sub-title lang="en">S01E02</sub-title>
+    <episode-num system="xmltv_ns">0.1.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261220081500 +0800" stop="20261220090500 +0800" channel="axn">
+    <title lang="en">FBI: International S4, Ep 13</title>
+    <sub-title lang="en">S04E13</sub-title>
+    <episode-num system="xmltv_ns">3.12.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261220090500 +0800" stop="20261220095500 +0800" channel="axn">
+    <title lang="en">FBI: International S4, Ep 14</title>
+    <sub-title lang="en">S04E14</sub-title>
+    <episode-num system="xmltv_ns">3.13.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261220095500 +0800" stop="20261220105000 +0800" channel="axn">
+    <title lang="en">FBI: International S4, Ep 15</title>
+    <sub-title lang="en">S04E15</sub-title>
+    <episode-num system="xmltv_ns">3.14.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261220105000 +0800" stop="20261220114500 +0800" channel="axn">
+    <title lang="en">The Rainmaker S2, Ep 3</title>
+    <sub-title lang="en">S02E03</sub-title>
+    <episode-num system="xmltv_ns">1.2.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261220114500 +0800" stop="20261220124000 +0800" channel="axn">
+    <title lang="en">Hudson &amp; Rex S7, Ep 8</title>
+    <sub-title lang="en">S07E08</sub-title>
+    <episode-num system="xmltv_ns">6.7.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261220124000 +0800" stop="20261220133500 +0800" channel="axn">
+    <title lang="en">Hudson &amp; Rex S8, Ep 1</title>
+    <sub-title lang="en">S08E01</sub-title>
+    <episode-num system="xmltv_ns">7.0.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261220133500 +0800" stop="20261220143000 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 10</title>
+    <sub-title lang="en">S02E10</sub-title>
+    <episode-num system="xmltv_ns">1.9.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261220143000 +0800" stop="20261220170000 +0800" channel="axn">
+    <title lang="en">Taiwan Professional Basketball</title>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261220170000 +0800" stop="20261220173000 +0800" channel="axn">
+    <title lang="en">Cyril: Simply Magic, Ep 1</title>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261220173000 +0800" stop="20261220180000 +0800" channel="axn">
+    <title lang="en">Cyril: Simply Magic, Ep 2</title>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261220180000 +0800" stop="20261220190000 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 11</title>
+    <sub-title lang="en">S02E11</sub-title>
+    <episode-num system="xmltv_ns">1.10.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261220190000 +0800" stop="20261220200000 +0800" channel="axn">
+    <title lang="en">Doc S1, Ep 1</title>
+    <sub-title lang="en">S01E01</sub-title>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261220200000 +0800" stop="20261220210000 +0800" channel="axn">
+    <title lang="en">Doc S1, Ep 2</title>
+    <sub-title lang="en">S01E02</sub-title>
+    <episode-num system="xmltv_ns">0.1.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261220210000 +0800" stop="20261220225500 +0800" channel="axn">
+    <title lang="en">Hurry Up Tomorrow</title>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261220225500 +0800" stop="20261220235000 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 10</title>
+    <sub-title lang="en">S02E10</sub-title>
+    <episode-num system="xmltv_ns">1.9.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261220235000 +0800" stop="20261221004500 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 11</title>
+    <sub-title lang="en">S02E11</sub-title>
+    <episode-num system="xmltv_ns">1.10.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261221004500 +0800" stop="20261221020500 +0800" channel="axn">
+    <title lang="en">The Traitors USA S3, Ep 2</title>
+    <sub-title lang="en">S03E02</sub-title>
+    <episode-num system="xmltv_ns">2.1.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261221020500 +0800" stop="20261221032500 +0800" channel="axn">
+    <title lang="en">The Traitors USA S3, Ep 3</title>
+    <sub-title lang="en">S03E03</sub-title>
+    <episode-num system="xmltv_ns">2.2.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261221032500 +0800" stop="20261221042000 +0800" channel="axn">
+    <title lang="en">The Rainmaker S2, Ep 3</title>
+    <sub-title lang="en">S02E03</sub-title>
+    <episode-num system="xmltv_ns">1.2.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261221042000 +0800" stop="20261221051000 +0800" channel="axn">
+    <title lang="en">FBI: International S4, Ep 14</title>
+    <sub-title lang="en">S04E14</sub-title>
+    <episode-num system="xmltv_ns">3.13.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261221051000 +0800" stop="20261221060000 +0800" channel="axn">
+    <title lang="en">FBI: International S4, Ep 15</title>
+    <sub-title lang="en">S04E15</sub-title>
+    <episode-num system="xmltv_ns">3.14.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261221060000 +0800" stop="20261221064500 +0800" channel="axn">
+    <title lang="en">Coroner S4, Ep 9</title>
+    <sub-title lang="en">S04E09</sub-title>
+    <episode-num system="xmltv_ns">3.8.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261221064500 +0800" stop="20261221073500 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 11</title>
+    <sub-title lang="en">S02E11</sub-title>
+    <episode-num system="xmltv_ns">1.10.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261221073500 +0800" stop="20261221082000 +0800" channel="axn">
+    <title lang="en">Doc S1, Ep 2</title>
+    <sub-title lang="en">S01E02</sub-title>
+    <episode-num system="xmltv_ns">0.1.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261221082000 +0800" stop="20261221091500 +0800" channel="axn">
+    <title lang="en">Hudson &amp; Rex S8, Ep 1</title>
+    <sub-title lang="en">S08E01</sub-title>
+    <episode-num system="xmltv_ns">7.0.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261221091500 +0800" stop="20261221100500 +0800" channel="axn">
+    <title lang="en">Coroner S4, Ep 9</title>
+    <sub-title lang="en">S04E09</sub-title>
+    <episode-num system="xmltv_ns">3.8.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261221100500 +0800" stop="20261221110000 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 11</title>
+    <sub-title lang="en">S02E11</sub-title>
+    <episode-num system="xmltv_ns">1.10.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261221110000 +0800" stop="20261221115000 +0800" channel="axn">
+    <title lang="en">FBI: International S4, Ep 15</title>
+    <sub-title lang="en">S04E15</sub-title>
+    <episode-num system="xmltv_ns">3.14.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261221115000 +0800" stop="20261221124500 +0800" channel="axn">
+    <title lang="en">Doc S1, Ep 2</title>
+    <sub-title lang="en">S01E02</sub-title>
+    <episode-num system="xmltv_ns">0.1.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261221124500 +0800" stop="20261221140500 +0800" channel="axn">
+    <title lang="en">The Traitors USA S3, Ep 4</title>
+    <sub-title lang="en">S03E04</sub-title>
+    <episode-num system="xmltv_ns">2.3.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261221140500 +0800" stop="20261221145500 +0800" channel="axn">
+    <title lang="en">Coroner S4, Ep 9</title>
+    <sub-title lang="en">S04E09</sub-title>
+    <episode-num system="xmltv_ns">3.8.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261221145500 +0800" stop="20261221155000 +0800" channel="axn">
+    <title lang="en">FBI: International S4, Ep 15</title>
+    <sub-title lang="en">S04E15</sub-title>
+    <episode-num system="xmltv_ns">3.14.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261221155000 +0800" stop="20261221164500 +0800" channel="axn">
+    <title lang="en">Hudson &amp; Rex S8, Ep 1</title>
+    <sub-title lang="en">S08E01</sub-title>
+    <episode-num system="xmltv_ns">7.0.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261221164500 +0800" stop="20261221180500 +0800" channel="axn">
+    <title lang="en">The Traitors USA S3, Ep 5</title>
+    <sub-title lang="en">S03E05</sub-title>
+    <episode-num system="xmltv_ns">2.4.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261221180500 +0800" stop="20261221190000 +0800" channel="axn">
+    <title lang="en">Hudson &amp; Rex S8, Ep 2</title>
+    <sub-title lang="en">S08E02</sub-title>
+    <episode-num system="xmltv_ns">7.1.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261221190000 +0800" stop="20261221195500 +0800" channel="axn">
+    <title lang="en">Coroner S4, Ep 10</title>
+    <sub-title lang="en">S04E10</sub-title>
+    <episode-num system="xmltv_ns">3.9.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261221195500 +0800" stop="20261221205000 +0800" channel="axn">
+    <title lang="en">FBI: International S4, Ep 16</title>
+    <sub-title lang="en">S04E16</sub-title>
+    <episode-num system="xmltv_ns">3.15.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261221205000 +0800" stop="20261221214500 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 12</title>
+    <sub-title lang="en">S02E12</sub-title>
+    <episode-num system="xmltv_ns">1.11.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261221214500 +0800" stop="20261221224000 +0800" channel="axn">
+    <title lang="en">Doc S1, Ep 3</title>
+    <sub-title lang="en">S01E03</sub-title>
+    <episode-num system="xmltv_ns">0.2.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261221224000 +0800" stop="20261221233500 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 12</title>
+    <sub-title lang="en">S02E12</sub-title>
+    <episode-num system="xmltv_ns">1.11.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261221233500 +0800" stop="20261222003000 +0800" channel="axn">
+    <title lang="en">Doc S1, Ep 3</title>
+    <sub-title lang="en">S01E03</sub-title>
+    <episode-num system="xmltv_ns">0.2.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261222003000 +0800" stop="20261222012500 +0800" channel="axn">
+    <title lang="en">FBI: International S4, Ep 16</title>
+    <sub-title lang="en">S04E16</sub-title>
+    <episode-num system="xmltv_ns">3.15.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261222012500 +0800" stop="20261222022000 +0800" channel="axn">
+    <title lang="en">Coroner S4, Ep 10</title>
+    <sub-title lang="en">S04E10</sub-title>
+    <episode-num system="xmltv_ns">3.9.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261222022000 +0800" stop="20261222031500 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 12</title>
+    <sub-title lang="en">S02E12</sub-title>
+    <episode-num system="xmltv_ns">1.11.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261222031500 +0800" stop="20261222034500 +0800" channel="axn">
+    <title lang="en">Cyril: Simply Magic, Ep 5</title>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261222034500 +0800" stop="20261222050500 +0800" channel="axn">
+    <title lang="en">The Traitors USA S3, Ep 5</title>
+    <sub-title lang="en">S03E05</sub-title>
+    <episode-num system="xmltv_ns">2.4.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261222050500 +0800" stop="20261222060000 +0800" channel="axn">
+    <title lang="en">Hudson &amp; Rex S8, Ep 2</title>
+    <sub-title lang="en">S08E02</sub-title>
+    <episode-num system="xmltv_ns">7.1.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261222060000 +0800" stop="20261222064500 +0800" channel="axn">
+    <title lang="en">Coroner S4, Ep 10</title>
+    <sub-title lang="en">S04E10</sub-title>
+    <episode-num system="xmltv_ns">3.9.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261222064500 +0800" stop="20261222073500 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 12</title>
+    <sub-title lang="en">S02E12</sub-title>
+    <episode-num system="xmltv_ns">1.11.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261222073500 +0800" stop="20261222082000 +0800" channel="axn">
+    <title lang="en">Doc S1, Ep 3</title>
+    <sub-title lang="en">S01E03</sub-title>
+    <episode-num system="xmltv_ns">0.2.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261222082000 +0800" stop="20261222091500 +0800" channel="axn">
+    <title lang="en">Hudson &amp; Rex S8, Ep 2</title>
+    <sub-title lang="en">S08E02</sub-title>
+    <episode-num system="xmltv_ns">7.1.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261222091500 +0800" stop="20261222100500 +0800" channel="axn">
+    <title lang="en">Coroner S4, Ep 10</title>
+    <sub-title lang="en">S04E10</sub-title>
+    <episode-num system="xmltv_ns">3.9.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261222100500 +0800" stop="20261222110000 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 12</title>
+    <sub-title lang="en">S02E12</sub-title>
+    <episode-num system="xmltv_ns">1.11.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261222110000 +0800" stop="20261222115000 +0800" channel="axn">
+    <title lang="en">FBI: International S4, Ep 16</title>
+    <sub-title lang="en">S04E16</sub-title>
+    <episode-num system="xmltv_ns">3.15.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261222115000 +0800" stop="20261222124500 +0800" channel="axn">
+    <title lang="en">Doc S1, Ep 3</title>
+    <sub-title lang="en">S01E03</sub-title>
+    <episode-num system="xmltv_ns">0.2.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261222124500 +0800" stop="20261222140500 +0800" channel="axn">
+    <title lang="en">The Traitors USA S3, Ep 5</title>
+    <sub-title lang="en">S03E05</sub-title>
+    <episode-num system="xmltv_ns">2.4.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261222140500 +0800" stop="20261222145500 +0800" channel="axn">
+    <title lang="en">Coroner S4, Ep 10</title>
+    <sub-title lang="en">S04E10</sub-title>
+    <episode-num system="xmltv_ns">3.9.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261222145500 +0800" stop="20261222155000 +0800" channel="axn">
+    <title lang="en">FBI: International S4, Ep 16</title>
+    <sub-title lang="en">S04E16</sub-title>
+    <episode-num system="xmltv_ns">3.15.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261222155000 +0800" stop="20261222164500 +0800" channel="axn">
+    <title lang="en">Hudson &amp; Rex S8, Ep 2</title>
+    <sub-title lang="en">S08E02</sub-title>
+    <episode-num system="xmltv_ns">7.1.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261222164500 +0800" stop="20261222180500 +0800" channel="axn">
+    <title lang="en">The Traitors USA S3, Ep 6</title>
+    <sub-title lang="en">S03E06</sub-title>
+    <episode-num system="xmltv_ns">2.5.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261222180500 +0800" stop="20261222190000 +0800" channel="axn">
+    <title lang="en">Hudson &amp; Rex S8, Ep 3</title>
+    <sub-title lang="en">S08E03</sub-title>
+    <episode-num system="xmltv_ns">7.2.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261222190000 +0800" stop="20261222195500 +0800" channel="axn">
+    <title lang="en">Coroner S4, Ep 11</title>
+    <sub-title lang="en">S04E11</sub-title>
+    <episode-num system="xmltv_ns">3.10.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261222195500 +0800" stop="20261222205000 +0800" channel="axn">
+    <title lang="en">FBI: International S4, Ep 17</title>
+    <sub-title lang="en">S04E17</sub-title>
+    <episode-num system="xmltv_ns">3.16.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261222205000 +0800" stop="20261222214500 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 13</title>
+    <sub-title lang="en">S02E13</sub-title>
+    <episode-num system="xmltv_ns">1.12.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261222214500 +0800" stop="20261222224000 +0800" channel="axn">
+    <title lang="en">Doc S1, Ep 4</title>
+    <sub-title lang="en">S01E04</sub-title>
+    <episode-num system="xmltv_ns">0.3.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261222224000 +0800" stop="20261222233500 +0800" channel="axn">
+    <title lang="en">Private Eyes S2, Ep 13</title>
+    <sub-title lang="en">S02E13</sub-title>
+    <episode-num system="xmltv_ns">1.12.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261222233500 +0800" stop="20261223003000 +0800" channel="axn">
+    <title lang="en">Doc S1, Ep 4</title>
+    <sub-title lang="en">S01E04</sub-title>
+    <episode-num system="xmltv_ns">0.3.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+  <programme start="20261223003000 +0800" stop="20261223012500 +0800" channel="axn">
+    <title lang="en">FBI: International S4, Ep 17</title>
+    <sub-title lang="en">S04E17</sub-title>
+    <episode-num system="xmltv_ns">3.16.0/1</episode-num>
+    <category lang="en">Series</category>
+  </programme>
+</tv>
